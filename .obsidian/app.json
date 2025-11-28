@@ -1,0 +1,13 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "newFileFolderPath": "asserts",
+  "newLinkFormat": "relative",
+  "attachmentFolderPath": "./asserts",
+  "useMarkdownLinks": true,
+  "strictLineBreaks": true,
+  "showLineNumber": true,
+  "rightToLeft": false,
+  "showUnsupportedFiles": true,
+  "promptDelete": false
+}

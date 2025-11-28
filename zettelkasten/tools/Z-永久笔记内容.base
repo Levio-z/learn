@@ -1,0 +1,12 @@
+views:
+  - type: table
+    name: 表格
+    filters:
+      and:
+        - file.tags.contains("permanent")
+    order:
+      - file.name
+      - tags
+    sort: []
+    columnSize:
+      file.name: 316

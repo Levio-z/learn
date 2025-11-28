@@ -1,0 +1,354 @@
+{
+  "main": {
+    "id": "8132b948290145be",
+    "type": "split",
+    "children": [
+      {
+        "id": "757eae97f8d3c4d5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d2c3b030cb97fbe7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-基本概念.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Rust-类型强制-基本概念"
+            }
+          },
+          {
+            "id": "2239c05f10895fa9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-基本概念.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Rust-类型强制-基本概念"
+            }
+          },
+          {
+            "id": "4b78cdef313433c1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-基本概念-TOC.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Rust-自动解引用-基本概念-TOC"
+            }
+          },
+          {
+            "id": "0592a846429d9a31",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8a8800200120c5ee",
+    "type": "split",
+    "children": [
+      {
+        "id": "1fa38d3feba33e18",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0fe5b33cf789f8bd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "强制类",
+                "matchingCase": true,
+                "explainSearch": true,
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "byModifiedTime"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "4392fad63f342d43",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          },
+          {
+            "id": "17479cae4de7a937",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 483.5
+  },
+  "right": {
+    "id": "c07893f13fca5c15",
+    "type": "split",
+    "children": [
+      {
+        "id": "3bd85aef5c920be4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "82dd315635a62154",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Areas/basic/算法和数据机构/plan-算法.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "plan-算法 的反向链接列表"
+            }
+          },
+          {
+            "id": "43e579353bbd21c2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Areas/basic/算法和数据机构/plan-算法.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "plan-算法 的出链列表"
+            }
+          },
+          {
+            "id": "a5b781be8c449bfb",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1a30a2a6e639f0cb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Areas/basic/算法和数据机构/Area/notes/滑动窗口的思想.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "滑动窗口的思想 的大纲"
+            }
+          },
+          {
+            "id": "32b2c7e3847b5ca0",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "1750c74a32ad3812",
+            "type": "leaf",
+            "state": {
+              "type": "git-history-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "git-history-view"
+            }
+          },
+          {
+            "id": "68197b81fb277331",
+            "type": "leaf",
+            "state": {
+              "type": "code-execute-manage-executors",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "code-execute-manage-executors"
+            }
+          },
+          {
+            "id": "7d22e942b43be298",
+            "type": "leaf",
+            "state": {
+              "type": "mermaid-toolbar-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "mermaid-toolbar-view"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:创建新数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "markdown-importer:打开 Markdown 格式转换器": false,
+      "obsidian-git:Open Git source control": false,
+      "mermaid-tools:Open Mermaid Toolbar": false,
+      "copilot:Open Copilot Chat": false
+    }
+  },
+  "active": "17479cae4de7a937",
+  "lastOpenFiles": [
+    "zettelkasten/templates/topic/tocs",
+    "zettelkasten/templates/topic/resources",
+    "zettelkasten/templates/topic/projects",
+    "zettelkasten/templates/topic/archives",
+    "zettelkasten/templates/topic",
+    "Areas/Rust/Rust-MOC.md.md",
+    "Areas/Rust/plan-rust.md",
+    "Resources/资料.md",
+    "Resources/学习路线.md",
+    "zettelkasten/templates/project/README.md",
+    "Zettelkasten/fleeting/卡片笔记模板.md",
+    "Templates/对每项技能的描述模板.md",
+    "zettelkasten/templates/project/4 note/toc/笔记-note-TOC.md",
+    "zettelkasten/templates/project/4 note/fleeting/卡片笔记模板 1.md",
+    "zettelkasten/tools/该项目遵循的卡片笔记类型.md",
+    "Templates/项目/5 输出/主备.md",
+    "zettelkasten/templates/project/4 note/reference",
+    "zettelkasten/templates/project/4 note/toc",
+    "zettelkasten/templates/project/4 note/project",
+    "zettelkasten/templates/project/4 note/archieve",
+    "zettelkasten/templates/project/4 note/fleeting",
+    "zettelkasten/tools/Z-wiki.base",
+    "Areas/course/浙大软件工程/atomic note/过程适应.md",
+    "zettelkasten/templates/project/2 大纲/项目总览.md",
+    "Zettelkasten/fleeting/抢占式多任务处理.md",
+    "Zettelkasten/permanent/并发的基本概念.md",
+    "Templates/note/卡片笔记模板 1.md",
+    "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-强制点.md",
+    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-基本概念-TOC.md",
+    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-规则.md",
+    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-方法调用&&方法接收器.md",
+    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-函数参数.md",
+    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-Deref语义继承.md",
+    "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-基本概念.md",
+    "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-强制类型转换分类.md",
+    "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-unsize && CoerceUnsized.md",
+    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118111911.png",
+    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118111857.png",
+    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118111847.png",
+    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118111845.png",
+    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118095849.png",
+    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118094842.png",
+    "Projects/设计模式/23经典设计模式/结构型/装饰器模式/asserts/Pasted image 20251115095117.png",
+    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251115092535.png",
+    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251115092310.png",
+    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251115092120.png",
+    "未命名.canvas",
+    "Areas/Rust/Area/1 基本概念/3 库/库/crate/未命名.canvas",
+    "Projects/开源操作系统训练营/2025 人工智能训练营/C++/Chatgpt/声明/未命名.canvas",
+    "Areas/Rust/Rust/未命名.canvas",
+    "Projects/MIT 6.824/笔记/Paper/MapReduce/未命名.canvas"
+  ]
+}
