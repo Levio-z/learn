@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "d2c3b030cb97fbe7",
+            "id": "50c3ceb22cf69d4b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-基本概念.md",
+                "file": "areas/basic/哲学/projects/B站大问题/4 note/atomic/大问题-不能自制.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,16 +28,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Rust-类型强制-基本概念"
+              "title": "大问题-不能自制"
             }
           },
           {
-            "id": "2239c05f10895fa9",
+            "id": "e620c5498bc5ae7c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-基本概念.md",
+                "file": "areas/reference/book/理性生活指南/4 note/reference/内在价值-作用.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,40 +52,28 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Rust-类型强制-基本概念"
+              "title": "内在价值-作用"
             }
           },
           {
-            "id": "4b78cdef313433c1",
+            "id": "5b41ac75955d8f4d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "release-notes",
               "state": {
-                "file": "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-基本概念-TOC.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "currentVersion": "1.10.6"
               },
-              "icon": "lucide-file",
-              "title": "Rust-自动解引用-基本概念-TOC"
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.10.6"
             }
           },
           {
-            "id": "0592a846429d9a31",
+            "id": "27e89dd232e993ab",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "areas/reference/book/理性生活指南/4 note/permanent/理性情绪行为疗法-基本过程.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -100,11 +88,82 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "理性情绪行为疗法-基本过程"
+            }
+          },
+          {
+            "id": "90e420fe6557ddc8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "areas/basic/心理&人际&沟通技巧/tocs/沟通技巧-toc.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "沟通技巧-toc"
+            }
+          },
+          {
+            "id": "13b573cd1abdd20b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "areas/basic/心理&人际&沟通技巧/tocs/沟通技巧-toc.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "沟通技巧-toc"
+            }
+          },
+          {
+            "id": "da3494e1f8088524",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "areas/reference/book/理性生活指南/4 note/permanent/理性情绪行为疗法-基本过程.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "理性情绪行为疗法-基本过程"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -162,7 +221,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 483.5
+    "width": 617.5
   },
   "right": {
     "id": "c07893f13fca5c15",
@@ -251,8 +310,8 @@
             "state": {
               "type": "git-history-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-history-view"
+              "icon": "history",
+              "title": "History"
             }
           },
           {
@@ -261,8 +320,8 @@
             "state": {
               "type": "code-execute-manage-executors",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "code-execute-manage-executors"
+              "icon": "command-glyph",
+              "title": "Execution Runtimes"
             }
           },
           {
@@ -271,8 +330,8 @@
             "state": {
               "type": "mermaid-toolbar-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "mermaid-toolbar-view"
+              "icon": "trident-custom",
+              "title": "Mermaid Toolbar"
             }
           }
         ],
@@ -280,7 +339,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 308.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -293,48 +352,49 @@
       "command-palette:打开命令面板": false,
       "markdown-importer:打开 Markdown 格式转换器": false,
       "obsidian-git:Open Git source control": false,
-      "mermaid-tools:Open Mermaid Toolbar": false,
-      "copilot:Open Copilot Chat": false
+      "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "0592a846429d9a31",
+  "active": "50c3ceb22cf69d4b",
   "lastOpenFiles": [
-    "zettelkasten/templates/topic/tocs",
-    "zettelkasten/templates/topic/resources",
-    "zettelkasten/templates/topic/projects",
-    "zettelkasten/templates/topic/archives",
-    "zettelkasten/templates/topic",
-    "Areas/Rust/Rust-MOC.md.md",
-    "Areas/Rust/plan-rust.md",
-    "Resources/资料.md",
-    "Resources/学习路线.md",
-    "zettelkasten/templates/project/README.md",
-    "Zettelkasten/fleeting/卡片笔记模板.md",
-    "Templates/对每项技能的描述模板.md",
-    "zettelkasten/templates/project/4 note/toc/笔记-note-TOC.md",
-    "zettelkasten/templates/project/4 note/fleeting/卡片笔记模板 1.md",
-    "zettelkasten/tools/该项目遵循的卡片笔记类型.md",
-    "Templates/项目/5 输出/主备.md",
-    "zettelkasten/templates/project/4 note/reference",
-    "zettelkasten/templates/project/4 note/toc",
-    "zettelkasten/templates/project/4 note/project",
-    "zettelkasten/templates/project/4 note/archieve",
-    "zettelkasten/templates/project/4 note/fleeting",
-    "zettelkasten/tools/Z-wiki.base",
-    "Areas/course/浙大软件工程/atomic note/过程适应.md",
-    "zettelkasten/templates/project/2 大纲/项目总览.md",
-    "Zettelkasten/fleeting/抢占式多任务处理.md",
-    "Zettelkasten/permanent/并发的基本概念.md",
-    "Templates/note/卡片笔记模板 1.md",
-    "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-强制点.md",
-    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-基本概念-TOC.md",
-    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-规则.md",
-    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-方法调用&&方法接收器.md",
-    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-函数参数.md",
-    "Areas/Rust/Area/1 基本概念/2 进阶/2.1 所有权、生命周期和内存系统/2.1.3 生命周期和引用/引用机制/Rust-自动解引用/Rust-自动解引用-Deref语义继承.md",
-    "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-基本概念.md",
-    "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-强制类型转换分类.md",
-    "Areas/Rust/Area/1 基本概念/2 进阶/2.2 类型系统、数据布局/2.2.1 类型基础/类型强制/Rust-类型强制-unsize && CoerceUnsized.md",
+    "areas/basic/哲学/projects/B站大问题/4 note/atomic/asserts/Pasted image 20251202165249.png",
+    "areas/basic/哲学/projects/B站大问题/4 note/atomic/asserts/Pasted image 20251202165139.png",
+    "areas/basic/哲学/projects/B站大问题/4 note/atomic/asserts/Pasted image 20251202164211.png",
+    "areas/basic/哲学/projects/B站大问题/4 note/atomic/asserts",
+    "areas/basic/哲学/projects/B站大问题/4 note/fleeting/该项目遵循的卡片笔记类型 1.md",
+    "areas/basic/哲学/projects/B站大问题/4 note/atomic/大问题-不能自制.md",
+    "areas/basic/哲学/tocs/大问题.md",
+    "areas/basic/哲学/projects/B站大问题/3 开发日志/3.1 我是谁.md",
+    "areas/basic/哲学/projects/B站大问题/3 开发日志/3.1 初始化.md",
+    "areas/basic/哲学/projects/B站大问题/3 开发日志/3.2 开发日志2.md",
+    "areas/basic/哲学/projects/B站大问题/4 note/toc/笔记-note-TOC.md",
+    "areas/basic/哲学/projects/B站大问题/4 note/toc",
+    "areas/basic/哲学/projects/B站大问题/4 note/reference",
+    "areas/basic/哲学/projects/B站大问题/4 note/project",
+    "areas/basic/哲学/projects/B站大问题/4 note/permanent",
+    "areas/basic/哲学/projects/B站大问题/4 note/fleeting",
+    "areas/basic/哲学/projects/B站大问题/4 note/draft",
+    "areas/basic/哲学/projects/B站大问题/4 note/archieve",
+    "areas/basic/哲学/projects/B站大问题/4 note/atomic",
+    "areas/basic/哲学/projects/B站大问题/2 大纲/项目总览.md",
+    "areas/basic/哲学/projects/B站大问题/README.md",
+    "areas/basic/哲学/projects/B站大问题/5 输出",
+    "areas/reference/book/理性生活指南/3 开发日志/卡片笔记模板 1 1 1 1.md",
+    "areas/basic/哲学/tocs/未命名.md",
+    "areas/reference/book/理性生活指南/4 note/permanent/理性情绪疗法-“理性倾向者”与情绪宣泄的矛盾的汇报分析.md",
+    "areas/reference/book/理性生活指南/4 note/reference/理性情绪疗法-外部表现和内在自我价值感 1.md",
+    "areas/basic/心理&人际&沟通技巧/tocs/沟通技巧-toc 1.md",
+    "areas/reference/book/理性生活指南/4 note/reference/内在价值-作用.md",
+    "areas/basic/心理&人际&沟通技巧/resources/理性情绪疗法-书单.md",
+    "areas/reference/book/理性生活指南/4 note/permanent/理性情绪疗法-情绪的三个组成部分.md",
+    "areas/basic/心理&人际&沟通技巧/tocs/控制情绪-toc.md",
+    "areas/basic/心理&人际&沟通技巧/tocs/沟通技巧-toc.md",
+    "areas/basic/认知&实践/tocs/学习&应用中技巧-toc.md",
+    "areas/reference/book/理性生活指南/4 note/permanent/理性情绪疗法-烦乱是因为自己相信烦乱产生的.md",
+    "areas/reference/book/理性生活指南/4 note/reference/行事方式-系统的行事方式如何提高效率、增强心里健康、促成长期目标达成.md",
+    "areas/reference/book/理性生活指南/4 note/reference/如何和神经过敏者相处.md",
+    "areas/reference/book/理性生活指南/3 开发日志/第一章/第1章 你可以在多大程度上依赖于自我治疗.md",
+    "areas/reference/book/理性生活指南/4 note/permanent/理性情绪行为疗法-基本过程.md",
     "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118111911.png",
     "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118111857.png",
     "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118111847.png",
@@ -343,8 +403,6 @@
     "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118094842.png",
     "Projects/设计模式/23经典设计模式/结构型/装饰器模式/asserts/Pasted image 20251115095117.png",
     "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251115092535.png",
-    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251115092310.png",
-    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251115092120.png",
     "未命名.canvas",
     "Areas/Rust/Area/1 基本概念/3 库/库/crate/未命名.canvas",
     "Projects/开源操作系统训练营/2025 人工智能训练营/C++/Chatgpt/声明/未命名.canvas",
