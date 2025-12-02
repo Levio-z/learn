@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "areas/basic/哲学/projects/B站大问题/4 note/atomic/大问题-不能自制.md",
+                "file": "areas/basic/哲学/projects/B站大问题/4 note/atomic/大问题-失业.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "大问题-不能自制"
+              "title": "大问题-失业"
             }
           },
           {
@@ -357,12 +357,13 @@
   },
   "active": "50c3ceb22cf69d4b",
   "lastOpenFiles": [
+    "areas/basic/哲学/projects/B站大问题/4 note/atomic/大问题-不能自制.md",
+    "areas/basic/哲学/projects/B站大问题/4 note/atomic/大问题-失业.md",
     "areas/basic/哲学/projects/B站大问题/4 note/atomic/asserts/Pasted image 20251202165249.png",
     "areas/basic/哲学/projects/B站大问题/4 note/atomic/asserts/Pasted image 20251202165139.png",
     "areas/basic/哲学/projects/B站大问题/4 note/atomic/asserts/Pasted image 20251202164211.png",
     "areas/basic/哲学/projects/B站大问题/4 note/atomic/asserts",
     "areas/basic/哲学/projects/B站大问题/4 note/fleeting/该项目遵循的卡片笔记类型 1.md",
-    "areas/basic/哲学/projects/B站大问题/4 note/atomic/大问题-不能自制.md",
     "areas/basic/哲学/tocs/大问题.md",
     "areas/basic/哲学/projects/B站大问题/3 开发日志/3.1 我是谁.md",
     "areas/basic/哲学/projects/B站大问题/3 开发日志/3.1 初始化.md",
@@ -402,7 +403,6 @@
     "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118095849.png",
     "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251118094842.png",
     "Projects/设计模式/23经典设计模式/结构型/装饰器模式/asserts/Pasted image 20251115095117.png",
-    "Areas/basic/系统设计和架构/Projects/极客时间从0开始学架构学习/4 notes/asserts/Pasted image 20251115092535.png",
     "未命名.canvas",
     "Areas/Rust/Area/1 基本概念/3 库/库/crate/未命名.canvas",
     "Projects/开源操作系统训练营/2025 人工智能训练营/C++/Chatgpt/声明/未命名.canvas",
